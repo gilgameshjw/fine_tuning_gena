@@ -1,0 +1,18 @@
+dataset:
+  data_dir: "data/fairy_tales/" # example data
+
+model:
+  hf_repo_id: "OpenMachineAI/Gena1-OM-7Mil-Base"   # ← Replace with real repo ID
+  hf_token: #null  # ← Optional: put your HF read token here !NOT in git!
+  local_model_dir: "./models/Gena1-OM-7Mil-Base"
+  torchscript_filename: "vwm_factorized.pt"
+  seq_len: 1024
+
+training:
+  batch_size: 4
+  learning_rate: 1e-5
+  num_epochs: 35
+  device: "cpu"
+
+output:
+  save_dir: "./final_fairy_gena1"
